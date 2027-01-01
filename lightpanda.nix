@@ -14,7 +14,7 @@
 
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "lightpanda-bin";
-  version = "1.0.7";
+  version = "1.0.11";
 
   src =
     finalAttrs.passthru.sources.${stdenvNoCC.hostPlatform.system}
@@ -59,19 +59,19 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     sources = {
       "x86_64-linux" = fetchurl {
         url = "https://github.com/lightpanda-io/browser/releases/download/${finalAttrs.version}/lightpanda-x86_64-linux";
-        hash = "sha256-lVSRhjsO7IySogk2lyBdMxqJRBdJZbo/dyxnSS46TRY=";
+        hash = "sha256-hzRmKHGSnFZlFnCkzjgtWgjoqnAdtc/zM//4KWoewSA=";
       };
       "aarch64-linux" = fetchurl {
         url = "https://github.com/lightpanda-io/browser/releases/download/${finalAttrs.version}/lightpanda-aarch64-linux";
-        hash = "sha256-qxKMTuPkiSeBvhF/DB7+e6ALcZIv0S5QdWirT0hhBRE=";
+        hash = "sha256-iw9Hl/ip+QvPqOdre/BWAzld8oLNn9Fx3w1SKnkt5D4=";
       };
       "x86_64-darwin" = fetchurl {
         url = "https://github.com/lightpanda-io/browser/releases/download/${finalAttrs.version}/lightpanda-x86_64-macos";
-        hash = "sha256-Bbp9MYdBeQ1kHaI/lCyOHtjd9eTkwpiIWE051sLkh3w=";
+        hash = "sha256-Pn+CY+JQVNsmuMZm6hxmKKoHcZBoZzfSR0uqpHwz00A=";
       };
       "aarch64-darwin" = fetchurl {
         url = "https://github.com/lightpanda-io/browser/releases/download/${finalAttrs.version}/lightpanda-aarch64-macos";
-        hash = "sha256-XdaEgfFD03O94h4dfFZ7OeNtli7YrN35X2mSz86vu7w=";
+        hash = "sha256-Crz86SjaqC1/9yNTUavFs/T+kG9c56h9N2XM7R4BylM=";
       };
     };
 
